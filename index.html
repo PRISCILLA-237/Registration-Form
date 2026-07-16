@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="fonts/css/all.css" />
+    <link rel="stylesheet" href="index.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration</title>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar">
+        <div class="logo">Logo</div>
+        <div class="menu">
+          <ul>
+            <li>Home</li>
+            <li>Blog</li>
+            <li>Service</li>
+            <li>About</li>
+          </ul>
+        </div>
+        <div class="btn">
+          <button>Sign in</button>
+          <button>Sign up</button>
+        </div>
+      </nav>
+
+      <div class="content">
+        <div class="forms">
+          <div class="signup active " id="signup">
+            <h3>Sign Up</h3>
+            <form action="" method="post">
+              <div class="name">
+                <input-info>
+                  <i class="fas fa-user"></i>
+                  <input type="text" name="" id="" placeholder="First Name" />
+                </input-info>
+                <input-info>
+                  <i class="fas fa-user"></i>
+                  <input type="text" name="" id="" placeholder="Surname" />
+                </input-info>
+              </div>
+              <div class="info">
+                <input-info>
+                  <i class="fas fa-envelope"></i>
+                  <input type="email" name="" id="" placeholder="Email" />
+                </input-info>
+                <input-info>
+                  <i class="fas fa-key"></i>
+                  <input type="password" name="" id="" placeholder="Password" />
+                </input-info>
+                <input-info>
+                  <i class="fas fa-key"></i>
+                  <input
+                    type="password"
+                    name=""
+                    id=""
+                    placeholder="Confirm Password" />
+                </input-info>
+              </div>
+              <button>Register</button>
+            </form>
+            <p style="color: white; margin-top: 10px;">Already have an account? <a href="#login" style="text-decoration: none;">Login</a></p>
+          </div>
+          <div class="login  " id="login">
+            <h3>Login</h3>
+            <form action="" method="post">
+                <div class="info">
+                    <input-info>
+                  <i class="fas fa-envelope"></i>
+                  <input type="email" name="" id="" placeholder="Email" />
+                </input-info>
+                    <input-info>
+                  <i class="fas fa-key"></i>
+                  <input type="password" name="" id="" placeholder="Password" />
+                </input-info>
+                </div>
+                <button>Login</button> 
+            </form>
+            <p style="color: white;">I don't have an account? <a href="#signup" style="text-decoration: none;">Sign Up</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
